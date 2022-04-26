@@ -8,4 +8,4 @@
 [zhishikoo](https://book.zhishikoo.com/)
 [arxiv.org](https://arxiv.org/)
 
-# Torrent
+# Torrents
