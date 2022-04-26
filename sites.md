@@ -9,3 +9,6 @@
 [arxiv.org](https://arxiv.org/)
 
 # Torrents
+
+# SpeedTest
+[pingGithub](http://ping.chinaz.com/github.com)
