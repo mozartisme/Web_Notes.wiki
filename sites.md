@@ -5,3 +5,5 @@
 [iyd.wang](https://www.iyd.wang/top-download)
 [ScientificMagazines](http://scientificmagazines.top/)
 [patent](https://www.patenthub.cn/)
+[zhishikoo](https://book.zhishikoo.com/)
+[arxiv.org](https://arxiv.org/)
