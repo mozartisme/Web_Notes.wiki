@@ -12,4 +12,4 @@
 
 # SpeedTest
 [pingGithub](http://ping.chinaz.com/github.com)
-[FastGithub](hub.おうか.tw)
+[FastGithub](https://hub.xn--p8jhe.tw/)
